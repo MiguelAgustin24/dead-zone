@@ -18,4 +18,4 @@ A top-down 3D zombie survival shooter made in Unity 6. In each of three levels y
 
 Tip: click inside the game once so it can capture the keyboard and play sound.
 
-Made by Miguel Agustin, with AI assistance from Claude (Anthropic).
+Made by the DEAD ZONE Team, with AI assistance from Claude (Anthropic).
